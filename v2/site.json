@@ -11,7 +11,7 @@
       "name": "App Store",
       "badge": "assets/brand/appstore.png",
       "lightBadge": {
-        "src": "https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us?releaseDate=1760313600",
+        "src": "assets/brand/appstorelight.svg",
         "width": 120,
         "height": 40
       },
@@ -34,7 +34,7 @@
   ],
   "games": [
     {
-      "title": "Jigsaw Solitaire – World Tour",
+      "title": "Jigsaw Solitaire",
       "artwork": {
         "src": "https://play-lh.googleusercontent.com/DtFjJenK1lI7UT1TYKB-2qVF0f7H7Fpi9pYvwupbxytaPstEOufJtgFjg9rdI3AWJgfg6ZobxRZ45r4KW3vi=w240-h480",
         "color": "#cbdedc"
