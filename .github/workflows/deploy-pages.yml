@@ -1,0 +1,56 @@
+name: Deploy website to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare the published site
+        shell: bash
+        run: |
+          publish_dir="$RUNNER_TEMP/feelfrolic-pages"
+          mkdir -p "$publish_dir"
+          cp -R v1/. "$publish_dir/"
+
+          if [ -f v2/index.html ]; then
+            mkdir -p "$publish_dir/v2"
+            cp -R v2/. "$publish_dir/v2/"
+          fi
+
+          # Keep these URLs at the domain root across website versions.
+          cp -R .well-known "$publish_dir/"
+          cp CNAME app-ads.txt googleb97e365c42ef6ff4.html facebook-data-deletion.html play.html play-*.html "$publish_dir/"
+          test -f "$publish_dir/index.html"
+
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/feelfrolic-pages
+          include-hidden-files: true
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
