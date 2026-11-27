@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feel Frolic Games</title>
+  <meta name="description" content="Discover mobile games from Feel Frolic Games on Google Play and the App Store.">
+  <link rel="icon" href="assets/brand/fficon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#games">
+        <img src="assets/brand/fflogo.png" alt="Feel Frolic Games home" width="900" height="149">
+      </a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#games" aria-current="page">Games</a>
+        <a href="#about">About Us</a>
+        <a href="#support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="shell main-content" tabindex="-1">
+    <p class="site-status" id="site-status" role="status">Loading games…</p>
+    <noscript><p>Enable JavaScript to browse the games and open the studio pages.</p></noscript>
+
+    <section id="games" aria-label="Games">
+      <ul class="game-grid" id="game-list"></ul>
+    </section>
+
+    <section id="about" class="information-panel" aria-labelledby="about-heading" hidden>
+      <h1 id="about-heading">About Us</h1>
+      <p class="studio-tagline" id="tagline"></p>
+      <p id="about-copy"></p>
+    </section>
+
+    <section id="support" class="information-panel" aria-labelledby="support-heading" hidden>
+      <h1 id="support-heading">Support</h1>
+      <p id="support-copy"></p>
+      <a class="email-link" id="support-email"></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-links">
+        <nav aria-label="Studio">
+          <a href="#games">Games</a>
+          <a href="#about">About Us</a>
+          <a href="#support">Support</a>
+        </nav>
+        <nav id="developer-links" aria-label="Developer profiles"></nav>
+      </div>
+      <div class="footer-details">
+        <p id="copyright"></p>
+        <nav id="legal-links" aria-label="Legal"></nav>
+      </div>
+    </div>
+  </footer>
+
+  <template id="game-card">
+    <li class="game-card">
+      <article>
+        <div class="game-art">
+          <img alt="" width="256" height="256" decoding="async">
+        </div>
+        <div class="game-details">
+          <h2 class="game-title"></h2>
+          <div class="store-links"></div>
+        </div>
+      </article>
+    </li>
+  </template>
+</body>
+</html>

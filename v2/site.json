@@ -1,0 +1,81 @@
+{
+  "studio": {
+    "name": "Feel Frolic Games",
+    "tagline": "We make games that will make you feel frolic!",
+    "about": "Feel Frolic Games is an independent mobile game studio based in Rajkot, India. We make casual games for Android and iOS, from travel puzzles and match-three games to dragon battles.",
+    "support": "Need help with one of our games? Email us with the game name, your device model, and a short description of what happened.",
+    "email": "feelfrolic@gmail.com"
+  },
+  "stores": {
+    "appStore": {
+      "name": "App Store",
+      "label": "Download on the App Store",
+      "badge": "assets/brand/appstore.png",
+      "developerUrl": "https://apps.apple.com/us/developer/feel-frolic-games/id1791912056"
+    },
+    "googlePlay": {
+      "name": "Google Play",
+      "label": "Get it on Google Play",
+      "badge": "assets/brand/googleplay.png",
+      "developerUrl": "https://play.google.com/store/apps/dev?id=7567354409521072690"
+    }
+  },
+  "legalLinks": [
+    { "name": "Privacy Policy", "url": "/privacy.html" },
+    { "name": "Terms of Service", "url": "/terms.html" }
+  ],
+  "games": [
+    {
+      "title": "Jigsaw Solitaire – World Tour",
+      "artwork": {
+        "src": "https://play-lh.googleusercontent.com/DtFjJenK1lI7UT1TYKB-2qVF0f7H7Fpi9pYvwupbxytaPstEOufJtgFjg9rdI3AWJgfg6ZobxRZ45r4KW3vi=w240-h480",
+        "color": "#cbdedc"
+      },
+      "links": {
+        "appStore": "https://apps.apple.com/us/app/jigsaw-solitaire-world-tour/id6778659401",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.ffg.jigsaw.solitaire.card.puzzle.games.world.tour"
+      }
+    },
+    {
+      "title": "Fun Box",
+      "artwork": { "src": "assets/games/fun-box.png", "color": "#eee1c1" },
+      "links": {
+        "appStore": "https://apps.apple.com/us/app/game-of-games-offline-games/id6753612555",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.FeelFrolic.Free.Games.GameOfGames.OfflineGames"
+      }
+    },
+    {
+      "title": "Dragon Fight",
+      "artwork": { "src": "assets/games/dragon-fight.png", "color": "#ddd6e6" },
+      "links": {
+        "appStore": "https://apps.apple.com/us/app/dragon-fight/id6740844214",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.feelfrolic.mergegames.mergedragons.mergemaster"
+      }
+    },
+    {
+      "title": "Epic Match",
+      "artwork": { "src": "assets/games/epic-match.png", "color": "#ecd5d8" },
+      "links": {
+        "appStore": "https://apps.apple.com/us/app/epic-match-match-3-games/id6743422039",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.feelfrolic.games.puzzle.match3.saga.matchmaster.epicmatch"
+      }
+    },
+    {
+      "title": "Arrow",
+      "artwork": {
+        "src": "https://play-lh.googleusercontent.com/bgY_aSmkgCW9OTq7wB2xurOYh5Du4PrTU4tUEkNgpAaaEHsnRyN2nZVqwpH76vVkXz_WGFutRj-Oo_ztRYTtsow=w240-h480",
+        "color": "#d4dee4"
+      },
+      "links": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.ffg.arrow.puzzle.game"
+      }
+    },
+    {
+      "title": "Monster Fight",
+      "artwork": { "src": "assets/games/monster-fight.png", "color": "#dedcd2" },
+      "links": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.FeelFrolic.WizardMaster"
+      }
+    }
+  ]
+}
