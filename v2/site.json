@@ -9,20 +9,28 @@
   "stores": {
     "appStore": {
       "name": "App Store",
-      "label": "Download on the App Store",
       "badge": "assets/brand/appstore.png",
+      "lightBadge": {
+        "src": "https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us?releaseDate=1760313600",
+        "width": 120,
+        "height": 40
+      },
       "developerUrl": "https://apps.apple.com/us/developer/feel-frolic-games/id1791912056"
     },
     "googlePlay": {
       "name": "Google Play",
-      "label": "Get it on Google Play",
       "badge": "assets/brand/googleplay.png",
+      "lightBadge": {
+        "src": "assets/brand/googleplaylight.svg",
+        "width": 118,
+        "height": 35
+      },
       "developerUrl": "https://play.google.com/store/apps/dev?id=7567354409521072690"
     }
   },
   "legalLinks": [
-    { "name": "Privacy Policy", "url": "/privacy.html" },
-    { "name": "Terms of Service", "url": "/terms.html" }
+    { "name": "Privacy Policy", "url": "privacy.html" },
+    { "name": "Terms of Service", "url": "terms.html" }
   ],
   "games": [
     {
