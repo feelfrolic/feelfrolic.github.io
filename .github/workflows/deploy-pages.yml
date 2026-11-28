@@ -33,12 +33,10 @@ jobs:
         run: |
           publish_dir="$RUNNER_TEMP/feelfrolic-pages"
           mkdir -p "$publish_dir"
-          cp -R v1/. "$publish_dir/"
+          cp -R v2/. "$publish_dir/"
 
-          if [ -f v2/index.html ]; then
-            mkdir -p "$publish_dir/v2"
-            cp -R v2/. "$publish_dir/v2/"
-          fi
+          # Keep the existing v2 preview URLs working.
+          cp -R v2 "$publish_dir/"
 
           # Keep these URLs at the domain root across website versions.
           cp -R .well-known "$publish_dir/"
