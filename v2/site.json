@@ -35,10 +35,7 @@
   "games": [
     {
       "title": "Jigsaw Solitaire",
-      "artwork": {
-        "src": "https://play-lh.googleusercontent.com/DtFjJenK1lI7UT1TYKB-2qVF0f7H7Fpi9pYvwupbxytaPstEOufJtgFjg9rdI3AWJgfg6ZobxRZ45r4KW3vi=w240-h480",
-        "color": "#cbdedc"
-      },
+      "artwork": { "src": "assets/games/jigsaw-solitaire.png", "color": "#cbdedc" },
       "links": {
         "appStore": "https://apps.apple.com/us/app/jigsaw-solitaire-world-tour/id6778659401",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.ffg.jigsaw.solitaire.card.puzzle.games.world.tour"
@@ -70,10 +67,7 @@
     },
     {
       "title": "Arrow",
-      "artwork": {
-        "src": "https://play-lh.googleusercontent.com/bgY_aSmkgCW9OTq7wB2xurOYh5Du4PrTU4tUEkNgpAaaEHsnRyN2nZVqwpH76vVkXz_WGFutRj-Oo_ztRYTtsow=w240-h480",
-        "color": "#d4dee4"
-      },
+      "artwork": { "src": "assets/games/arrow.png", "color": "#d4dee4" },
       "links": {
         "googlePlay": "https://play.google.com/store/apps/details?id=com.ffg.arrow.puzzle.game"
       }
