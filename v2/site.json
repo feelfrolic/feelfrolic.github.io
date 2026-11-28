@@ -29,29 +29,33 @@
     }
   },
   "legalLinks": [
-    { "name": "Privacy Policy", "url": "privacy.html" },
-    { "name": "Terms of Service", "url": "terms.html" }
+    {
+      "name": "Privacy Policy",
+      "url": "privacy.html"
+    },
+    {
+      "name": "Terms of Service",
+      "url": "terms.html"
+    }
   ],
   "games": [
     {
       "title": "Jigsaw Solitaire",
-      "artwork": { "src": "assets/games/jigsaw-solitaire.png", "color": "#cbdedc" },
+      "artwork": {
+        "src": "assets/games/jigsaw-solitaire.png",
+        "color": "#cbdedc"
+      },
       "links": {
         "appStore": "https://apps.apple.com/us/app/jigsaw-solitaire-world-tour/id6778659401",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.ffg.jigsaw.solitaire.card.puzzle.games.world.tour"
       }
     },
     {
-      "title": "Fun Box",
-      "artwork": { "src": "assets/games/fun-box.png", "color": "#eee1c1" },
-      "links": {
-        "appStore": "https://apps.apple.com/us/app/game-of-games-offline-games/id6753612555",
-        "googlePlay": "https://play.google.com/store/apps/details?id=com.FeelFrolic.Free.Games.GameOfGames.OfflineGames"
-      }
-    },
-    {
       "title": "Dragon Fight",
-      "artwork": { "src": "assets/games/dragon-fight.png", "color": "#ddd6e6" },
+      "artwork": {
+        "src": "assets/games/dragon-fight.png",
+        "color": "#ddd6e6"
+      },
       "links": {
         "appStore": "https://apps.apple.com/us/app/dragon-fight/id6740844214",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.feelfrolic.mergegames.mergedragons.mergemaster"
@@ -59,22 +63,42 @@
     },
     {
       "title": "Epic Match",
-      "artwork": { "src": "assets/games/epic-match.png", "color": "#ecd5d8" },
+      "artwork": {
+        "src": "assets/games/epic-match.png",
+        "color": "#ecd5d8"
+      },
       "links": {
         "appStore": "https://apps.apple.com/us/app/epic-match-match-3-games/id6743422039",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.feelfrolic.games.puzzle.match3.saga.matchmaster.epicmatch"
       }
     },
     {
+      "title": "Fun Box",
+      "artwork": {
+        "src": "assets/games/fun-box.png",
+        "color": "#eee1c1"
+      },
+      "links": {
+        "appStore": "https://apps.apple.com/us/app/game-of-games-offline-games/id6753612555",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.FeelFrolic.Free.Games.GameOfGames.OfflineGames"
+      }
+    },
+    {
       "title": "Arrow",
-      "artwork": { "src": "assets/games/arrow.png", "color": "#d4dee4" },
+      "artwork": {
+        "src": "assets/games/arrow.png",
+        "color": "#d4dee4"
+      },
       "links": {
         "googlePlay": "https://play.google.com/store/apps/details?id=com.ffg.arrow.puzzle.game"
       }
     },
     {
       "title": "Monster Fight",
-      "artwork": { "src": "assets/games/monster-fight.png", "color": "#dedcd2" },
+      "artwork": {
+        "src": "assets/games/monster-fight.png",
+        "color": "#dedcd2"
+      },
       "links": {
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FeelFrolic.WizardMaster"
       }
